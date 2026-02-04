@@ -1,0 +1,15 @@
+streamlit
+numpy
+pandas
+matplotlib
+pulp
+transformers
+qiskit
+networkx
+nltk
+vaderSentiment
+fpdf
+pillow
+openpyxl
+scikit-learn
+streamlit-extras
